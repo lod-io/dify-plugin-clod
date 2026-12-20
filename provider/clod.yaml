@@ -1,0 +1,48 @@
+provider: clod
+label:
+  en_US: CLōD
+description:
+  en_US: 'CLōD chat and embedding models through one OpenAI-compatible API key: free-tier text models plus pay-as-you-go open and frontier models with tool calling and vision.'
+icon_small:
+  en_US: icon.svg
+icon_small_dark:
+  en_US: icon-dark.svg
+icon_large:
+  en_US: icon.svg
+icon_large_dark:
+  en_US: icon-dark.svg
+background: '#F6EFE6'
+help:
+  title:
+    en_US: Get your CLōD API key
+  url:
+    en_US: https://app.clod.io
+supported_model_types:
+  - llm
+  - text-embedding
+configurate_methods:
+  - predefined-model
+provider_credential_schema:
+  credential_form_schemas:
+    - variable: api_key
+      label:
+        en_US: API Key
+      type: secret-input
+      required: true
+      placeholder:
+        en_US: Enter your CLōD API key
+      url: https://app.clod.io
+models:
+  llm:
+    position: models/llm/_position.yaml
+    predefined:
+      - models/llm/*.yaml
+  text_embedding:
+    predefined:
+      - models/text_embedding/*.yaml
+extra:
+  python:
+    provider_source: provider/clod.py
+    model_sources:
+      - models/llm/llm.py
+      - models/text_embedding/text_embedding.py

@@ -1,0 +1,42 @@
+version: 0.1.0
+type: plugin
+author: lod-io
+name: clod
+label:
+  en_US: CLōD
+description:
+  en_US: 'CLōD chat and embedding models through one OpenAI-compatible API key: free-tier text models plus pay-as-you-go open and frontier models with tool calling and vision.'
+icon: icon.svg
+icon_dark: icon-dark.svg
+created_at: '2026-12-20T00:00:00Z'
+resource:
+  memory: 268435456
+  permission:
+    model:
+      enabled: true
+      llm: true
+      text_embedding: true
+      rerank: false
+      tts: false
+      speech2text: false
+      moderation: false
+network:
+  domains:
+    - api.clod.io
+plugins:
+  models:
+    - provider/clod.yaml
+meta:
+  version: 0.1.0
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: '3.12'
+    entrypoint: main
+  minimum_dify_version: '1.0.0'
+privacy: PRIVACY.md
+repo: https://github.com/lod-io/dify-plugin-clod
+contact: privacy@clod.io
+verified: false

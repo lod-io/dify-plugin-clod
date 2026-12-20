@@ -1,0 +1,29 @@
+model: clod/llama-3p3-70b-instruct-turbo
+label:
+  en_US: 'Llama 3.3 70B Instruct Turbo'
+model_type: llm
+features:
+  - tool-call
+  - multi-tool-call
+  - stream-tool-call
+model_properties:
+  mode: chat
+  context_size: 128000
+parameter_rules:
+  - name: temperature
+    use_template: temperature
+  - name: top_p
+    use_template: top_p
+  - name: presence_penalty
+    use_template: presence_penalty
+  - name: frequency_penalty
+    use_template: frequency_penalty
+  - name: max_tokens
+    use_template: max_tokens
+    default: 4096
+    min: 1
+pricing:
+  input: '1.04'
+  output: '1.04'
+  unit: '0.000001'
+  currency: USD
