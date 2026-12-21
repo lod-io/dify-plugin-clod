@@ -1,5 +1,8 @@
 version: 0.1.0
 type: plugin
+tags:
+  - agent
+  - rag
 author: lod-io
 name: clod
 label:
